@@ -1,0 +1,13 @@
+# Geopandas Notebooks
+
+## Fundamentals
+
+* [Choropleth Classification schemes](http://nbviewer.ipython.org/github/geopandas/geopandas/blob/master/examples/choropleths.ipynb)
+* [Spatial Overlay Analysis](http://nbviewer.ipython.org/github/geopandas/geopandas/blob/master/examples/overlays.ipynb)
+* [Spatial Joins](http://nbviewer.ipython.org/github/geopandas/geopandas/blob/master/examples/spatial_joins.ipynb)
+
+## Examples
+
+* [Aggregating Polygons to Multipolygons](http://nbviewer.ipython.org/github/Ecotrust/aez-viewer/blob/master/docs/super-subzones/super-subzones.ipynb) by aggregating smaller polygons to their nearest large neighbor.
+* [Bioclimatic Envelope Modeling](http://nbviewer.ipython.org/github/Ecotrust/growth-yield-batch/blob/master/scripts/blm/Bioclimatic%20Envelope%20Modeling%20with%20False%20Negative%20Masking.ipynb): using Geopandas with scikit-learn, pyimpute, rasterio, and rasterstats to model species distributions from presence/absence point observations.
+* [Open Street Map integration](http://nbviewer.ipython.org/github/geopandas/geopandas/blob/osm/examples/osm.ipynb). Also demostrates the use of embeded geojson.io.
