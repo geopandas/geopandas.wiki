@@ -11,4 +11,4 @@
 * [Aggregating Polygons to Multipolygons](http://nbviewer.ipython.org/github/Ecotrust/aez-viewer/blob/master/docs/super-subzones/super-subzones.ipynb) by aggregating smaller polygons to their nearest large neighbor.
 * [Bioclimatic Envelope Modeling](http://nbviewer.ipython.org/github/Ecotrust/growth-yield-batch/blob/master/scripts/blm/Bioclimatic%20Envelope%20Modeling%20with%20False%20Negative%20Masking.ipynb): using Geopandas with scikit-learn, pyimpute, rasterio, and rasterstats to model species distributions from presence/absence point observations.
 * [Open Street Map integration](http://nbviewer.ipython.org/github/geopandas/geopandas/blob/osm/examples/osm.ipynb). Also demostrates the use of embeded geojson.io.
-* [Rasterstats] integration with geopandas and numpy.
+* [Rasterstats integration](http://nbviewer.ipython.org/github/perrygeo/python-raster-stats/blob/master/examples/Integrating%20with%20GeoPandas%20and%20Numpy.ipynb) with geopandas and numpy.
