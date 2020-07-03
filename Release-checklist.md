@@ -15,3 +15,5 @@ Packaging:
   * ``twine upload dist/*``
 * update docs on readthedocs (trigger any build, to trigger that the new tag / version gets added)
 * send announcement (based on the github release notes)
+
+Update geopandas.org with the latest docs as well (push to gh-pages branch)
