@@ -31,7 +31,7 @@ The GSoC project's goal is to deliver pure Python interface to GeoPackage, limit
 
 - [Martin Fleischmann](https://github.com/martinfleis)
 - Joris van den Bossche??
-- Brendan Ward??
+- [Brendan Ward](https://github.com/brendan-ward)
 - ??
 
 ### Resources
@@ -39,6 +39,9 @@ The GSoC project's goal is to deliver pure Python interface to GeoPackage, limit
 Official GeoPackage Standard Specification
 
 - [http://www.geopackage.org](http://www.geopackage.org/)
+
+Possible starting point:
+- [pgpkg](https://github.com/brendan-ward/pgpkg) (already vectorized and uses `pygeos`; needs update and validation against the spec)
 
 Relevant Python projects
 
