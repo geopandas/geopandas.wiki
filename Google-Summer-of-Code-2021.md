@@ -14,9 +14,7 @@ GeoPandas would like to keep fiona around, but make it optional. However, to kee
 
 We do not want to replace the full capability of fiona. Still, we would like to provide a basic functionality most users need, knowing that there's always the possibility of installing and using fiona if required. We aim to have native ability to read and write three most widely used geospatial file formats - ESRI Shapefile, GeoPackage and GeoJSON. Two of those, ESRI Shapefile and GeoJSON are almost ready thanks to existing JSON functionality in GeoPandas and the open source ecosystem (pyshp). GeoPandas can already generate GeoJSON-like output and create GeoDataFrames from JSON, and the methods need only minor amendments. Support of ESRI Shapefile is in the proof-of-a-concept stage (see PR [#1580](https://github.com/geopandas/geopandas/pull/1580)) in a relatively light-weight implementation thanks to pyshp, which deals with the file format itself. 
 
-However, such a stable possibility as we have with ESRI Shapefile does not seem to exist for GeoPackage. While there are some (maybe partial) Python interfaces (see Resources), it needs to be explored if we can rely on them or if we have to write our tooling. 
-
-The GSoC project's goal is to deliver pure Python interface to GeoPackage, limited to the reading and writing of vector data. Once finished, GeoPandas should quickly read and write vector files with the full support of layers without fiona or GDAL. The result can entirely depend on existing tooling, if we consider it stable enough (as pyshp) or create new bespoke tooling.
+However, such a stable possibility as we have with ESRI Shapefile does not seem to exist for GeoPackage yet. We have started exploring the options in a package called `pgpkg` and we believe that it is the right way forward. The GSoC project should take the proof-of-a-concept from `pgpkg` and turn it into a production-ready library linked directly to GeoPandas to deliver pure Python interface to GeoPackage, limited to the reading and writing of vector data. Once finished, GeoPandas should quickly read and write vector files with the full support of layers without fiona or GDAL. 
 
 ### Skills
 
@@ -40,7 +38,7 @@ Official GeoPackage Standard Specification
 
 - [http://www.geopackage.org](http://www.geopackage.org/)
 
-Possible starting point:
+Starting point:
 - [pgpkg](https://github.com/brendan-ward/pgpkg) (already vectorized and uses `pygeos`; needs update and validation against the spec)
 
 Relevant Python projects
