@@ -4,6 +4,8 @@ GeoPandas is an open-source project to make working with geospatial data in Pyth
 
 # Project ideas
 
+We have two projects for GSoC 2021: _**Pure Python GeoPackage IO**_ and _**Beautiful maps made simple: a static plotting project**_
+
 _Note: This list is still work in progress._
 
 ## Pure Python GeoPackage IO
@@ -51,3 +53,44 @@ Relevant Python projects
 ESRI Shapefile implementation
 - [POC: pyshp IO for Shapefile #1580](https://github.com/geopandas/geopandas/pull/1580)
 - [https://github.com/GeospatialPython/pyshp](https://github.com/GeospatialPython/pyshp)
+
+
+***
+
+
+## Beautiful maps made simple: a static plotting project
+
+GeoPandas currently covers a broad range of geospatial tasks, from data exploration to advanced analysis. However, one moment may tempt the user to use different software - plotting. GeoPandas can create static maps based on matplotlib, but they are a bit basic at the moment. It isn't straightforward to generate a complex map in a production-quality which can go straight to an academic journal or infographic. We want to change this and remove barriers which we currently have and make it simple to create beautiful maps.
+Such a project is composed of multiple tasks. We need to link matplotlib functionality better to remove existing limitations of plot customisation. We should rework how the legend works and allow its easy adaptation to users' needs. Adding scale bar, north arrow, and other cartographic features (e.g. graticules) should be straightforward. And more.
+GeoPandas can already do many advanced styling; it is just not entirely (or at all) documented. That should change - the project should produce a series of examples showcasing both existing capabilities and those added during the summer.
+We need to diagnose what is required, fix bugs we are aware of and bring new features closely linked to the existing plotting ecosystem built around matplotlib and GeoPandas.
+
+### Skills
+
+- Experience with plotting
+- Familiarity with GeoPandas and matplotlib
+
+### Difficulty level
+
+- intermediate
+
+### Mentors
+
+- [Martin Fleischmann](https://github.com/martinfleis)
+- Joris van den Bossche
+- ?? help from matplotlib
+
+### Resources
+
+GeoPandas plotting issues
+
+- [https://github.com/geopandas/geopandas/issues?q=is%3Aopen+is%3Aissue+label%3Aplotting](https://github.com/geopandas/geopandas/issues?q=is%3Aopen+is%3Aissue+label%3Aplotting)
+
+Relevant Python packages
+
+- [https://matplotlib.org/](https://matplotlib.org/)
+- [https://splot.readthedocs.io](https://splot.readthedocs.io/)
+- [https://residentmario.github.io/geoplot/index.html](https://residentmario.github.io/geoplot/index.html)
+- [https://github.com/pysal/legendgram](https://github.com/pysal/legendgram)
+- [https://github.com/ppinard/matplotlib-scalebar](https://github.com/ppinard/matplotlib-scalebar)
+- [https://scitools.org.uk/cartopy/docs/latest/index.html](https://scitools.org.uk/cartopy/docs/latest/index.html)
