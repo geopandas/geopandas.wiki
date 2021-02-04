@@ -68,6 +68,8 @@ GeoPandas can already do many advanced styling; it is just not entirely (or at a
 
 We need to diagnose what is required, fix bugs we are aware of and bring new features closely linked to the existing plotting ecosystem built around matplotlib and GeoPandas.
 
+The project is a cooperation with matplotlib team.
+
 ### Skills
 
 - Experience with plotting
@@ -81,7 +83,7 @@ We need to diagnose what is required, fix bugs we are aware of and bring new fea
 
 - [Martin Fleischmann](https://github.com/martinfleis)
 - Joris van den Bossche??
-- ?? help from matplotlib
+- [Elliott Sales de Andrade](https://github.com/qulogic) (matplotlib)
 
 ### Resources
 
