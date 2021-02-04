@@ -60,9 +60,12 @@ ESRI Shapefile implementation
 
 ## Beautiful maps made simple: a static plotting project
 
-GeoPandas currently covers a broad range of geospatial tasks, from data exploration to advanced analysis. However, one moment may tempt the user to use different software - plotting. GeoPandas can create static maps based on matplotlib, but they are a bit basic at the moment. It isn't straightforward to generate a complex map in a production-quality which can go straight to an academic journal or infographic. We want to change this and remove barriers which we currently have and make it simple to create beautiful maps.
-Such a project is composed of multiple tasks. We need to link matplotlib functionality better to remove existing limitations of plot customisation. We should rework how the legend works and allow its easy adaptation to users' needs. Adding scale bar, north arrow, and other cartographic features (e.g. graticules) should be straightforward. And more.
+GeoPandas currently covers a broad range of geospatial tasks, from data exploration to advanced analysis. However, one moment may tempt the user to use different software - plotting. GeoPandas can create static maps based on matplotlib, but they are a bit basic at the moment. It isn't straightforward to generate a complex map in a production-quality which can go straight to an academic journal or an infographic. We want to change this and remove barriers which we currently have and make it simple to create beautiful maps.
+
+The project is composed of multiple tasks. We need to link matplotlib functionality better, to remove existing limitations of plot customisation. We should rework how the legend works and allow its easy adaptation to users' needs. Adding scale bar, north arrow, and other cartographic features (e.g. graticules) should be straightforward. And more.
+
 GeoPandas can already do many advanced styling; it is just not entirely (or at all) documented. That should change - the project should produce a series of examples showcasing both existing capabilities and those added during the summer.
+
 We need to diagnose what is required, fix bugs we are aware of and bring new features closely linked to the existing plotting ecosystem built around matplotlib and GeoPandas.
 
 ### Skills
@@ -77,7 +80,7 @@ We need to diagnose what is required, fix bugs we are aware of and bring new fea
 ### Mentors
 
 - [Martin Fleischmann](https://github.com/martinfleis)
-- Joris van den Bossche
+- Joris van den Bossche??
 - ?? help from matplotlib
 
 ### Resources
