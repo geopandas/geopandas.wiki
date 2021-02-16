@@ -6,8 +6,6 @@ GeoPandas is an open-source project to make working with geospatial data in Pyth
 
 We have two projects for GSoC 2021: _**Pure Python GeoPackage IO**_ and _**Beautiful maps made simple: a static plotting project**_
 
-_Note: This list is still work in progress._
-
 ## Pure Python GeoPackage IO
 
 GeoPandas currently depends on fiona to read and write most of the file formats. fiona, in turn, depends on GDAL, a mighty C library which allows reading almost any GIS file. However, installing fiona and GDAL can be cumbersome due to various dependency conflicts, which are not always easy to resolve. 
@@ -30,9 +28,7 @@ However, such a stable possibility as we have with ESRI Shapefile does not seem 
 ### Mentors
 
 - [Martin Fleischmann](https://github.com/martinfleis)
-- Joris van den Bossche??
 - [Brendan Ward](https://github.com/brendan-ward)
-- ??
 
 ### Resources
 
@@ -62,9 +58,7 @@ ESRI Shapefile implementation
 
 GeoPandas currently covers a broad range of geospatial tasks, from data exploration to advanced analysis. However, one moment may tempt the user to use different software - plotting. GeoPandas can create static maps based on matplotlib, but they are a bit basic at the moment. It isn't straightforward to generate a complex map in a production-quality which can go straight to an academic journal or an infographic. We want to change this and remove barriers which we currently have and make it simple to create beautiful maps.
 
-The project is composed of multiple tasks. We need to link matplotlib functionality better, to remove existing limitations of plot customisation. We should rework how the legend works and allow its easy adaptation to users' needs. Adding scale bar, north arrow, and other cartographic features (e.g. graticules) should be straightforward. And more.
-
-GeoPandas can already do many advanced styling; it is just not entirely (or at all) documented. That should change - the project should produce a series of examples showcasing both existing capabilities and those added during the summer.
+The project is composed of multiple tasks. We need to link matplotlib functionality better, to remove existing limitations of plot customisation. We should rework how the legend works and allow its easy adaptation to users' needs. Adding scale bar, north arrow, and other cartographic features (e.g. graticules) should be straightforward. And more, depending on the student's analysis.
 
 We need to diagnose what is required, fix bugs we are aware of and bring new features closely linked to the existing plotting ecosystem built around matplotlib and GeoPandas.
 
@@ -82,7 +76,6 @@ The project is a cooperation with matplotlib team.
 ### Mentors
 
 - [Martin Fleischmann](https://github.com/martinfleis)
-- Joris van den Bossche??
 - [Elliott Sales de Andrade](https://github.com/qulogic) (matplotlib)
 
 ### Resources
