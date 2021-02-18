@@ -39,6 +39,7 @@ This project will contribute toward enabling GeoPandas to natively read and writ
 
 ### Mentors
 
+- [Joris Van den Bossche](https://github.com/jorisvandenbossche)
 - [Martin Fleischmann](https://github.com/martinfleis)
 - [Brendan Ward](https://github.com/brendan-ward)
 
@@ -85,6 +86,7 @@ The project is a cooperation with matplotlib team.
 
 ### Mentors
 
+- [Joris Van den Bossche](https://github.com/jorisvandenbossche)
 - [Martin Fleischmann](https://github.com/martinfleis)
 - [Elliott Sales de Andrade](https://github.com/qulogic) (matplotlib)
 
