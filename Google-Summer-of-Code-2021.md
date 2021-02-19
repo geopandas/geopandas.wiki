@@ -4,7 +4,7 @@ GeoPandas is an open-source project that makes it easier to work with geospatial
 
 # Project ideas
 
-We have two projects for GSoC 2021: _**Pure Python GeoPackage IO**_ and _**Beautiful maps made simple: a static plotting project**_
+We have three projects for GSoC 2021: [Pure Python GeoPackage IO](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2021#pure-python-geopackage-io), [Beautiful maps made simple: a static plotting project](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2021#beautiful-maps-made-simple-a-static-plotting-project), and [GeoPandas - Dask bridge to scale geospatial analysis](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2021#geopandas---dask-bridge-to-scale-geospatial-analysis).
 
 ## Pure Python GeoPackage IO
 
@@ -104,3 +104,45 @@ Relevant Python packages
 - [https://github.com/pysal/legendgram](https://github.com/pysal/legendgram)
 - [https://github.com/ppinard/matplotlib-scalebar](https://github.com/ppinard/matplotlib-scalebar)
 - [https://scitools.org.uk/cartopy/docs/latest/index.html](https://scitools.org.uk/cartopy/docs/latest/index.html)
+
+
+***
+
+
+## GeoPandas - Dask bridge to scale geospatial analysis
+
+Dask ([https://dask.org/](https://dask.org/)) is a library that brings parallel and distributed computing to the PyData ecosystem. For example, it provides a Dask DataFrame that consists of partitioned pandas DataFrames. Each partition can be processed by a different process enabling the computation to be done in parallel or even out-of-core.
+
+GeoPandas operations relying on GEOS are currently all single-threaded, which severely limits the scalability of its usage and leaves most of the CPU cores just laying around, doing nothing.
+
+However, Dask could provide ways to scale geospatial operations in GeoPandas in a similar way it does it with pandas. There has been some effort to build a bridge between Dask and GeoPandas, currently taking the shape of the [dask-geopandas library](). While that already supports basic parallelisation, some of the critical components are not ready yet.
+
+This project should further extend the package enabling distributed spatial indexing and related spatial partitioning, parallelised IO and a range of other methods (e.g. `dissolve`, `plot`), aiming to get closer to a production-ready stage and an official release.
+
+### Skills
+
+- Experience with Dask
+- Familiarity with GeoPandas
+
+### Difficulty level
+
+- advanced
+
+### Mentors
+
+- [Joris Van den Bossche](https://github.com/jorisvandenbossche)
+- [Martin Fleischmann](https://github.com/martinfleis)
+
+### Resources
+
+Current development
+
+- https://github.com/jsignell/dask-geopandas
+
+Initial efforts and proof of a concept
+
+- https://github.com/mrocklin/dask-geopandas
+
+Dask documentation
+
+- https://dask.org/
