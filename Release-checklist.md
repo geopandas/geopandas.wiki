@@ -4,15 +4,13 @@ Releasing:
 * Tag the commit using an annotated tag. ``git tag -a v0.2.1 -m "Version 0.2.1"``
 * Push the RLS commit ``git push upstream master``
 * Also push the tag! ``git push upstream --tags ``
-* Create sdist: ``python setup.py sdist``
-* Make github release (ensure to add the sdist as asset)
+* The the github worflow will create sdist/wheel, upload to PyPI, create a GitHub release, and attach the sdist
+* Manually update the GitHub release body text (with content from changelog)
 
 Packaging:
 
 * update on conda-forge (should be done automatically once the github release is made)
-* update pypi:
-  * build wheel: ``python setup.py bdist_wheel --universal``
-  * ``twine upload dist/*``
+* PyPI is already done by workflow
 * update docs on readthedocs (trigger any build, to trigger that the new tag / version gets added)
 * send announcement (based on the github release notes)
 
