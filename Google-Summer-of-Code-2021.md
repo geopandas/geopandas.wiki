@@ -115,7 +115,7 @@ Dask ([https://dask.org/](https://dask.org/)) is a library that brings parallel 
 
 GeoPandas operations relying on GEOS are currently all single-threaded, which severely limits the scalability of its usage and leaves most of the CPU cores just laying around, doing nothing.
 
-However, Dask could provide ways to scale geospatial operations in GeoPandas in a similar way it does it with pandas. There has been some effort to build a bridge between Dask and GeoPandas, currently taking the shape of the [dask-geopandas library](). While that already supports basic parallelisation, some of the critical components are not ready yet.
+However, Dask could provide ways to scale geospatial operations in GeoPandas in a similar way it does it with pandas. There has been some effort to build a bridge between Dask and GeoPandas, currently taking the shape of the [dask-geopandas library](https://github.com/geopandas/dask-geopandas). While that already supports basic parallelisation, some of the critical components are not ready yet.
 
 This project should further extend the package enabling distributed spatial indexing and related spatial partitioning, parallelised IO and a range of other methods (e.g. `dissolve`, `plot`), aiming to get closer to a production-ready stage and an official release.
 
@@ -137,7 +137,7 @@ This project should further extend the package enabling distributed spatial inde
 
 Current development
 
-- https://github.com/jsignell/dask-geopandas
+- https://github.com/geopandas/dask-geopandas
 
 Initial efforts and proof of a concept
 
