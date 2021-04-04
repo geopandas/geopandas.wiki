@@ -2,6 +2,10 @@
 
 GeoPandas is an open-source project that makes it easier to work with geospatial data in Python. GeoPandas combines the capabilities of pandas and shapely (python interface to the GEOS library), providing geospatial operations in pandas and a high-level and performant interface to multiple geometries to shapely. It combines the power of the whole ecosystem of geo tools by building upon the capabilities of many other libraries including pygeos (vectorized GEOS API), fiona (reading/writing vector data with GDAL), pyproj (projections), rtree (spatial index), and others. GeoPandas enables you to easily do operations in Python that would otherwise require desktop applications like ArcGIS or QGIS or a spatial database such as PostGIS.
 
+## Proposal template
+
+Ideally, you should use [the template](https://docs.google.com/document/d/18Z26rpfrUfORR9J8ZsoAJGjArysG0zjj3Drq1ehr2Y4/edit?usp=sharing) to write your proposal.
+
 # Project ideas
 
 We have three projects for GSoC 2021: [Pure Python GeoPackage IO](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2021#pure-python-geopackage-io), [Beautiful maps made simple: a static plotting project](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2021#beautiful-maps-made-simple-a-static-plotting-project), and [GeoPandas - Dask bridge to scale geospatial analysis](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2021#geopandas---dask-bridge-to-scale-geospatial-analysis).
