@@ -2,6 +2,10 @@
 
 GeoPandas is an open-source project that makes it easier to work with geospatial data in Python. GeoPandas combines the capabilities of pandas and shapely (python interface to the GEOS library), providing geospatial operations in pandas and a high-level and performant interface to multiple geometries to shapely. It combines the power of the whole ecosystem of geo tools by building upon the capabilities of many other libraries including pygeos (vectorized GEOS API), fiona (reading/writing vector data with GDAL), pyproj (projections), rtree (spatial index), and others. GeoPandas enables you to easily do operations in Python that would otherwise require desktop applications like ArcGIS or QGIS or a spatial database such as PostGIS.
 
+## Contributing Guide for Students
+
+Please see the [NumFOCUS Contributing Guide for Students](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md) for helpful suggestions on putting together your project ideas and preparing your proposal.
+
 ## Proposal template
 
 Ideally, you should use [the template](https://docs.google.com/document/d/18Z26rpfrUfORR9J8ZsoAJGjArysG0zjj3Drq1ehr2Y4/edit?usp=sharing) to write your proposal.
