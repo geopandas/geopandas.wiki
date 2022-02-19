@@ -12,7 +12,7 @@ Ideally, you should use [the template](https://docs.google.com/document/d/18Z26r
 
 # Project ideas
 
-We have three projects for GSoC 2021: [Pure Python GeoPackage IO](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#pure-python-geopackage-io), [Beautiful maps made simple: a static plotting project](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#beautiful-maps-made-simple-a-static-plotting-project), and [GeoPandas - Dask bridge to scale geospatial analysis](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2021#geopandas---dask-bridge-to-scale-geospatial-analysis).
+We have four projects for GSoC 2022: [Pure Python GeoPackage IO](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#pure-python-geopackage-io), [S2 - bringing spherical geometry to Python](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#s2---bringing-spherical-geometry-to-python), [GeoPandas - Dask bridge to scale geospatial analysis](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#geopandas---dask-bridge-to-scale-geospatial-analysis), and [Beautiful maps made simple: a static plotting project](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#beautiful-maps-made-simple-a-static-plotting-project).
 
 ## Pure Python GeoPackage IO
 
@@ -76,47 +76,9 @@ ESRI Shapefile implementation
 
 ***
 
+## S2 - bringing spherical geometry to Python
 
-## Beautiful maps made simple: a static plotting project
-
-GeoPandas currently covers a broad range of geospatial tasks, from data exploration to advanced analysis. However, one moment may tempt the user to use different software - plotting. GeoPandas can create static maps based on matplotlib, but they are a bit basic at the moment. It isn't straightforward to generate a complex map in a production-quality which can go straight to an academic journal or an infographic. We want to change this and remove barriers which we currently have and make it simple to create beautiful maps.
-
-The project is composed of multiple tasks. We need to link matplotlib functionality better, to remove existing limitations of plot customisation. We should rework how the legend works and allow its easy adaptation to users' needs. Adding scale bar, north arrow, and other cartographic features (e.g. graticules) should be straightforward. And more, depending on the student's analysis.
-
-We need to diagnose what is required, fix bugs we are aware of and bring new features closely linked to the existing plotting ecosystem built around matplotlib and GeoPandas.
-
-### Skills
-
-- Experience with plotting
-- Familiarity with GeoPandas and matplotlib
-
-### Difficulty level
-
-- intermediate
-
-### Project size
-
-~175 hours
-
-### Mentors
-
-- [Joris Van den Bossche](https://github.com/jorisvandenbossche)
-- [Martin Fleischmann](https://github.com/martinfleis)
-
-### Resources
-
-GeoPandas plotting issues
-
-- [https://github.com/geopandas/geopandas/issues?q=is%3Aopen+is%3Aissue+label%3Aplotting](https://github.com/geopandas/geopandas/issues?q=is%3Aopen+is%3Aissue+label%3Aplotting)
-
-Relevant Python packages
-
-- [https://matplotlib.org/](https://matplotlib.org/)
-- [https://splot.readthedocs.io](https://splot.readthedocs.io/)
-- [https://residentmario.github.io/geoplot/index.html](https://residentmario.github.io/geoplot/index.html)
-- [https://github.com/pysal/legendgram](https://github.com/pysal/legendgram)
-- [https://github.com/ppinard/matplotlib-scalebar](https://github.com/ppinard/matplotlib-scalebar)
-- [https://scitools.org.uk/cartopy/docs/latest/index.html](https://scitools.org.uk/cartopy/docs/latest/index.html)
+To be drafted.
 
 
 ***
@@ -163,3 +125,47 @@ Initial efforts and proof of a concept
 Dask documentation
 
 - https://dask.org/
+
+***
+
+## Beautiful maps made simple: a static plotting project
+
+GeoPandas currently covers a broad range of geospatial tasks, from data exploration to advanced analysis. However, one moment may tempt the user to use different software - plotting. GeoPandas can create static maps based on matplotlib, but they are a bit basic at the moment. It isn't straightforward to generate a complex map in a production-quality which can go straight to an academic journal or an infographic. We want to change this and remove barriers which we currently have and make it simple to create beautiful maps.
+
+The project is composed of multiple tasks. We need to link matplotlib functionality better, to remove existing limitations of plot customisation. We should rework how the legend works and allow its easy adaptation to users' needs. Adding scale bar, north arrow, and other cartographic features (e.g. graticules) should be straightforward. And more, depending on the student's analysis.
+
+We need to diagnose what is required, fix bugs we are aware of and bring new features closely linked to the existing plotting ecosystem built around matplotlib and GeoPandas.
+
+### Skills
+
+- Experience with plotting
+- Familiarity with GeoPandas and matplotlib
+
+### Difficulty level
+
+- intermediate
+
+### Project size
+
+~175 hours
+
+### Mentors
+
+- [Joris Van den Bossche](https://github.com/jorisvandenbossche)
+- [Martin Fleischmann](https://github.com/martinfleis)
+
+### Resources
+
+GeoPandas plotting issues
+
+- [https://github.com/geopandas/geopandas/issues?q=is%3Aopen+is%3Aissue+label%3Aplotting](https://github.com/geopandas/geopandas/issues?q=is%3Aopen+is%3Aissue+label%3Aplotting)
+
+Relevant Python packages
+
+- [https://matplotlib.org/](https://matplotlib.org/)
+- [https://splot.readthedocs.io](https://splot.readthedocs.io/)
+- [https://residentmario.github.io/geoplot/index.html](https://residentmario.github.io/geoplot/index.html)
+- [https://github.com/pysal/legendgram](https://github.com/pysal/legendgram)
+- [https://github.com/ppinard/matplotlib-scalebar](https://github.com/ppinard/matplotlib-scalebar)
+- [https://scitools.org.uk/cartopy/docs/latest/index.html](https://scitools.org.uk/cartopy/docs/latest/index.html)
+
