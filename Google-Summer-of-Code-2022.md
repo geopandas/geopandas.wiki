@@ -45,6 +45,10 @@ This project will contribute toward enabling GeoPandas to natively read and writ
 
 - intermediate
 
+### Project size
+
+~175 hours
+
 ### Mentors
 
 - [Joris Van den Bossche](https://github.com/jorisvandenbossche)
@@ -90,6 +94,10 @@ We need to diagnose what is required, fix bugs we are aware of and bring new fea
 
 - intermediate
 
+### Project size
+
+~175 hours
+
 ### Mentors
 
 - [Joris Van den Bossche](https://github.com/jorisvandenbossche)
@@ -122,8 +130,8 @@ GeoPandas operations relying on GEOS are currently all single-threaded, which se
 
 However, Dask could provide ways to scale geospatial operations in GeoPandas in a similar way it does it with pandas. There has been some effort to build a bridge between Dask and GeoPandas, currently taking the shape of the [dask-geopandas library](https://github.com/geopandas/dask-geopandas). While that already supports basic parallelisation, some of the advanced components are not ready yet.
 
-This project should further extend the package enabling distributed spatial indexing and related spatial partitioning, parallelised IO and a range of other methods (e.g. `dissolve`, `plot`), aiming to get closer to a production-ready stage and an official release.
-
+This project should further extend the package enabling distributed spatial indexing, overlapping computation, and a range of other methods (e.g. `overlay`, `plot`), aiming to get closer to a production-ready stage. The project may involve contributions to Dask directly to add potential required support in the upstream library.
+ 
 ### Skills
 
 - Experience with Dask
@@ -132,6 +140,10 @@ This project should further extend the package enabling distributed spatial inde
 ### Difficulty level
 
 - advanced
+
+### Project size
+
+~175/350 hours
 
 ### Mentors
 
