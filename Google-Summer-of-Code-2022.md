@@ -12,7 +12,11 @@ Ideally, you should use [the template](https://docs.google.com/document/d/18Z26r
 
 # Project ideas
 
-We have four projects for GSoC 2022: [Pure Python GeoPackage IO](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#pure-python-geopackage-io), [S2 - bringing spherical geometry to Python](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#s2---bringing-spherical-geometry-to-python), [GeoPandas - Dask bridge to scale geospatial analysis](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#geopandas---dask-bridge-to-scale-geospatial-analysis), and [Beautiful maps made simple: a static plotting project](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#beautiful-maps-made-simple-a-static-plotting-project).
+We have four projects for GSoC 2022: 
+- [Pure Python GeoPackage IO](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#pure-python-geopackage-io), 
+- [S2 - bringing spherical geometry to Python](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#s2---bringing-spherical-geometry-to-python), 
+- [GeoPandas - Dask bridge to scale geospatial analysis](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#geopandas---dask-bridge-to-scale-geospatial-analysis)
+- [Beautiful maps made simple: a static plotting project](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#beautiful-maps-made-simple-a-static-plotting-project).
 
 ## Pure Python GeoPackage IO
 
@@ -78,7 +82,37 @@ ESRI Shapefile implementation
 
 ## S2 - bringing spherical geometry to Python
 
-To be drafted.
+GeoPandas currently assumes that all geometries it operates on are planar and uses the GEOS C library to manage them. Unfortunately, that means that any point on earth needs to be represented in a projected coordinate system (in meters, feet and alike) to work correctly. While that is a standard approach in GIS, it may be suboptimal for some applications. Another option is to replace GEOS with S2, a geometry engine representing data on a three-dimensional sphere, similarly to the implementation in the sf package in R. However, the interface between S2, written in C++, and Python does not currently exist (at least in a reliable form). 
+
+The GSoC project should explore potential development paths and result in a functional prototype of S2 Python bindings that could be exposed to a user similarly to how PyGEOS exposes GEOS capabilities and eventually embedded in GeoPandas as a second geometry engine.  
+
+### Skills
+
+- Experience with Python and C/C++
+- Experience in wrapping C++ libraries in Python is welcome
+
+### Difficulty level
+
+- advanced
+
+### Project size
+
+~350 hours
+
+### Mentors
+
+- [Joris Van den Bossche](https://github.com/jorisvandenbossche)
+- [Brendan Ward](https://github.com/brendan-ward)
+
+
+### Resources
+
+- Ongoing discussion: https://github.com/geopandas/community/issues/10
+- The S2 library from google: https://s2geometry.io/
+- R bindings for this: https://r-spatial.github.io/s2/
+- Announcement from R's `sf` that they will use S2 by default: https://r-spatial.org/r/2020/06/17/s2.html#sf-10-goodbye-flat-earth-welcome-s2-spherical-geometry
+- A geopandas issue about this: https://github.com/geopandas/geopandas/issues/2098
+- Python/NumPy compatible geographical index based on s2geometry: https://github.com/benbovy/pys2index
 
 
 ***
@@ -105,7 +139,7 @@ This project should further extend the package enabling distributed spatial inde
 
 ### Project size
 
-~175/350 hours
+~175/350 hours (flexible, depending on the specification of the project proposal)
 
 ### Mentors
 
