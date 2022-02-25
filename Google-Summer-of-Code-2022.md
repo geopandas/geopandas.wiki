@@ -12,7 +12,7 @@ Ideally, you should use [the template](https://docs.google.com/document/d/18Z26r
 
 # Project ideas
 
-We have four projects for GSoC 2022: 
+We have four project ideas for GSoC 2022: 
 - [Pure Python GeoPackage IO](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#pure-python-geopackage-io), 
 - [S2 - bringing spherical geometry to Python](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#s2---bringing-spherical-geometry-to-python), 
 - [GeoPandas - Dask bridge to scale geospatial analysis](https://github.com/geopandas/geopandas/wiki/Google-Summer-of-Code-2022#geopandas---dask-bridge-to-scale-geospatial-analysis)
