@@ -101,6 +101,7 @@ The GSoC project should explore potential development paths and result in a func
 
 ### Mentors
 
+- [Benoît Bovy](https://github.com/benbovy)
 - [Joris Van den Bossche](https://github.com/jorisvandenbossche)
 - [Brendan Ward](https://github.com/brendan-ward)
 
