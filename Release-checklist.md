@@ -11,5 +11,5 @@ Packaging:
 
 * update on conda-forge (should be done automatically once the github release is made)
 * PyPI is already done by workflow
-* update docs on readthedocs (trigger any build, to trigger that the new tag / version gets added)
+* update docs on readthedocs (should be done automatically)
 * send announcement (based on the github release notes)
